@@ -1,1 +1,0 @@
-(()=>{const k='noire_theme';document.documentElement.dataset.theme=localStorage.getItem(k)||'dark';document.addEventListener('DOMContentLoaded',()=>document.querySelector('#themeToggle')?.addEventListener('click',()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.setItem(k,t)}));})();
